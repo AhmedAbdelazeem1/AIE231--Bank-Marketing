@@ -1,0 +1,8 @@
+seed: 42
+data:
+  sep: ";"
+  target_col: "y"
+  test_size: 0.15
+  val_size: 0.15
+metric:
+  primary: "f1_positive"
