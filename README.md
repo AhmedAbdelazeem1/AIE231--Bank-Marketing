@@ -23,8 +23,10 @@ This project assists a bank marketing team in predicting whether a client will s
 ## 5. Setup & Usage
 ```bash
 python -m venv .venv
+
 # Windows:
 .venv\Scripts\activate
+
 # Linux/macOS:
 source .venv/bin/activate
 
